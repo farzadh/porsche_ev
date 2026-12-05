@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ps_pump_lcsc")(type "KiCad")(uri "${KIPRJMOD}/lib/ps_pump_lcsc.pretty")(options "")(descr "LCSC parts downloaded with easyeda2kicad"))
+)

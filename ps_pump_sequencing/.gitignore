@@ -1,0 +1,21 @@
+# KiCad automatic backups and manual design backups (history lives in git)
+kicad/ps_pump_sequencer-backups/
+backups/
+
+# KiCad per-user / cache / lock / autosave files
+kicad/*.kicad_prl
+kicad/fp-info-cache
+kicad/~*.lck
+kicad/_autosave-*
+kicad/*.dsn
+
+# JLCPCB-tools plugin working database (LCSC numbers live in the footprints)
+kicad/jlcpcb/project.db
+
+# Python bytecode
+**/__pycache__/
+
+# Manufacturer datasheets (copyrighted; keep links instead)
+datasheets/*.pdf
+
+# Keep: kicad/.generated_hashes.json - build.py needs it to protect the routed PCB
