@@ -1,0 +1,21 @@
+# Snapshot zip of the project folder (duplicate of what git tracks)
+CAN_Servo.zip
+
+# KiCad automatic backups (history lives in git)
+CAN_Servo/CAN_Servo-backups/
+
+# KiCad per-user / cache / lock / autosave files
+CAN_Servo/*.kicad_prl
+CAN_Servo/fp-info-cache
+CAN_Servo/~*.lck
+CAN_Servo/_autosave-*
+CAN_Servo/*.dsn
+
+# 3D export of the assembled board (28 MB; re-export with File > Export > STEP)
+CAN_Servo/CAN_Servo.step
+
+# JLCPCB-tools plugin working database (LCSC numbers live in the footprints)
+CAN_Servo/jlcpcb/project.db
+
+# Python bytecode
+**/__pycache__/
